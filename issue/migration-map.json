@@ -899,72 +899,72 @@
     {
       "path": "REQUIREMENTS.md",
       "issues": [
-        "issue/issue_定义Intake产品定位用户问题与产品家族关系.md",
-        "issue/issue_明确Intake首版健康授权与饮食记录交付范围.md",
-        "issue/issue_记录TS交互与设计原型的阶段边界.md",
-        "issue/issue_建立Intake独立TS原型画布页面导航与评审入口.md",
-        "issue/issue_重整TS原型Log热量预算日期与餐次卡片.md",
-        "issue/issue_实现TS原型Add相机识别编辑与可拖拽结果拉篮.md",
-        "issue/issue_补齐TS原型Bank目录缩略图与底部搜索筛选.md",
-        "issue/issue_整理TS原型Me个人状态目标编辑与健康同步状态.md",
-        "issue/issue_建立TS饮食记录应用的PWA与真实手机体验基线.md",
-        "issue/issue_完成TS饮食记录应用邮箱注册登录与退出体验.md",
-        "issue/issue_完成TS应用主屏幕安装与手机适配体验.md",
-        "issue/issue_联动Log日期热量预算宏量营养与餐次管理.md",
-        "issue/issue_完成Add食物识别编辑手动添加与返回流程.md",
-        "issue/issue_完成Bank搜索筛选添加食物与收藏管理.md",
-        "issue/issue_完成Me目标计划与基础资料编辑体验.md",
-        "issue/issue_保留TS饮食记录本地数据并隔离登录用户.md",
-        "issue/issue_展示TS应用数据存储说明与演示能力边界.md",
-        "issue/issue_补齐TS饮食记录原型登录输入识别的异常与空状态.md",
-        "issue/issue_验证TS应用Log添加食物库与目标设置的饮食记录闭环.md",
-        "issue/issue_记录可用TS应用数据账户与注册的阶段边界.md",
-        "issue/issue_建立轻量邮箱注册登录会话与服务端边界.md",
-        "issue/issue_迁移邮箱认证部署并保留被替代的NAS要求.md",
-        "issue/issue_建立TS饮食记录模型本地状态与持久化.md",
-        "issue/issue_验证TS食物记录变化后的营养预算计算.md",
-        "issue/issue_验收TS应用构建主屏幕使用与核心功能并准备迁移.md",
-        "issue/issue_保留已并入轻量账户任务的真实邮箱认证与部署记录.md",
-        "issue/issue_实现按用户隔离的LocalStorage饮食记录持久化.md",
-        "issue/issue_建立代码库维护的食物数据库CSV资产.md",
-        "issue/issue_明确TS饮食记录本地优先隐私与上传边界.md",
-        "issue/issue_配置推送后自动部署Intake至Vercel.md",
-        "issue/issue_隔离Intake代码维护与业务数据存储.md",
-        "issue/issue_记录原生iOS饮食预算应用的阶段边界.md",
-        "issue/issue_接入Apple健康授权身体能量与运动数据.md",
-        "issue/issue_实现饮食目标设置与每日实时热量预算计算.md",
-        "issue/issue_定义食物品牌餐次与饮食明细的营养数据模型.md",
-        "issue/issue_实现食物常用餐品牌与中英文别名搜索筛选.md",
-        "issue/issue_实现Intake原生底栏与核心页面导航.md",
-        "issue/issue_实现Me个人状态目标摘要与计划编辑.md",
-        "issue/issue_显示Me健康数据授权与逐项同步状态.md",
-        "issue/issue_连接Me历史回顾与收藏入口.md",
-        "issue/issue_实现Me设置入口与偏好菜单.md",
-        "issue/issue_实现Me订阅设置与付费状态入口.md",
-        "issue/issue_实现Me隐私与数据管理设置菜单.md",
-        "issue/issue_实现Log日期切换热量预算与营养进度概览.md",
-        "issue/issue_在Log提供语音输入记录入口.md",
-        "issue/issue_展示Log健康数据同步状态与操作入口.md",
-        "issue/issue_实现Log餐次列表的收起展开与食物明细操作.md",
-        "issue/issue_提供Log营养趋势与历史回顾入口.md",
-        "issue/issue_实现Record相机语音与可拖拽输入区域.md",
-        "issue/issue_在Record选择近期收藏食物并确认餐次记录.md",
-        "issue/issue_实现Bank食物目录搜索筛选与详情查看.md",
-        "issue/issue_在Bank管理自定义食物.md",
-        "issue/issue_在Bank管理常用收藏餐.md",
-        "issue/issue_实现Intake共用Liquid-Glass卡片与标签组件.md",
-        "issue/issue_实现底栏加号Record入口按钮.md",
-        "issue/issue_实现Intake共用底部上拉面板.md",
-        "issue/issue_实现统一空状态与错误提示组件.md",
-        "issue/issue_从Record或Bank手动选择食物份量并写入当日餐次.md",
-        "issue/issue_解析语音为食物与餐次并经用户确认后记录.md",
-        "issue/issue_实现拍照留档AI识别份量估算与确认入账流程.md",
-        "issue/issue_实现饮食记录免费付费边界与订阅恢复管理.md",
-        "issue/issue_说明健康照片语音与AI数据用途并遵守授权边界.md",
-        "issue/issue_支持饮食数据导出删除与本地状态清除.md",
-        "issue/issue_保持Intake原生玻璃视觉信息密度与辅助功能适配.md",
-        "issue/issue_使用中性长期饮食文案并避免焦虑式提示.md",
-        "issue/issue_记录饮食记录预算食物库与个人设置的功能验收标准.md"
+        "issue/issue-00017_定义Intake产品定位用户问题与产品家族关系.md",
+        "issue/issue-00049_明确Intake首版健康授权与饮食记录交付范围.md",
+        "issue/issue-00056_记录TS交互与设计原型的阶段边界.md",
+        "issue/issue-00040_建立Intake独立TS原型画布页面导航与评审入口.md",
+        "issue/issue-00065_重整TS原型Log热量预算日期与餐次卡片.md",
+        "issue/issue-00030_实现TS原型Add相机识别编辑与可拖拽结果拉篮.md",
+        "issue/issue-00053_补齐TS原型Bank目录缩略图与底部搜索筛选.md",
+        "issue/issue-00048_整理TS原型Me个人状态目标编辑与健康同步状态.md",
+        "issue/issue-00041_建立TS饮食记录应用的PWA与真实手机体验基线.md",
+        "issue/issue-00016_完成TS饮食记录应用邮箱注册登录与退出体验.md",
+        "issue/issue-00015_完成TS应用主屏幕安装与手机适配体验.md",
+        "issue/issue-00052_联动Log日期热量预算宏量营养与餐次管理.md",
+        "issue/issue-00012_完成Add食物识别编辑手动添加与返回流程.md",
+        "issue/issue-00013_完成Bank搜索筛选添加食物与收藏管理.md",
+        "issue/issue-00014_完成Me目标计划与基础资料编辑体验.md",
+        "issue/issue-00006_保留TS饮食记录本地数据并隔离登录用户.md",
+        "issue/issue-00039_展示TS应用数据存储说明与演示能力边界.md",
+        "issue/issue-00054_补齐TS饮食记录原型登录输入识别的异常与空状态.md",
+        "issue/issue-00068_验证TS应用Log添加食物库与目标设置的饮食记录闭环.md",
+        "issue/issue-00058_记录可用TS应用数据账户与注册的阶段边界.md",
+        "issue/issue-00044_建立轻量邮箱注册登录会话与服务端边界.md",
+        "issue/issue-00061_迁移邮箱认证部署并保留被替代的NAS要求.md",
+        "issue/issue-00042_建立TS饮食记录模型本地状态与持久化.md",
+        "issue/issue-00069_验证TS食物记录变化后的营养预算计算.md",
+        "issue/issue-00067_验收TS应用构建主屏幕使用与核心功能并准备迁移.md",
+        "issue/issue-00007_保留已并入轻量账户任务的真实邮箱认证与部署记录.md",
+        "issue/issue-00033_实现按用户隔离的LocalStorage饮食记录持久化.md",
+        "issue/issue-00043_建立代码库维护的食物数据库CSV资产.md",
+        "issue/issue-00050_明确TS饮食记录本地优先隐私与上传边界.md",
+        "issue/issue-00064_配置推送后自动部署Intake至Vercel.md",
+        "issue/issue-00066_隔离Intake代码维护与业务数据存储.md",
+        "issue/issue-00057_记录原生iOS饮食预算应用的阶段边界.md",
+        "issue/issue-00045_接入Apple健康授权身体能量与运动数据.md",
+        "issue/issue-00036_实现饮食目标设置与每日实时热量预算计算.md",
+        "issue/issue-00018_定义食物品牌餐次与饮食明细的营养数据模型.md",
+        "issue/issue-00035_实现食物常用餐品牌与中英文别名搜索筛选.md",
+        "issue/issue-00022_实现Intake原生底栏与核心页面导航.md",
+        "issue/issue-00025_实现Me个人状态目标摘要与计划编辑.md",
+        "issue/issue-00051_显示Me健康数据授权与逐项同步状态.md",
+        "issue/issue-00063_连接Me历史回顾与收藏入口.md",
+        "issue/issue-00027_实现Me设置入口与偏好菜单.md",
+        "issue/issue-00026_实现Me订阅设置与付费状态入口.md",
+        "issue/issue-00028_实现Me隐私与数据管理设置菜单.md",
+        "issue/issue-00023_实现Log日期切换热量预算与营养进度概览.md",
+        "issue/issue-00010_在Log提供语音输入记录入口.md",
+        "issue/issue-00038_展示Log健康数据同步状态与操作入口.md",
+        "issue/issue-00024_实现Log餐次列表的收起展开与食物明细操作.md",
+        "issue/issue-00046_提供Log营养趋势与历史回顾入口.md",
+        "issue/issue-00029_实现Record相机语音与可拖拽输入区域.md",
+        "issue/issue-00011_在Record选择近期收藏食物并确认餐次记录.md",
+        "issue/issue-00019_实现Bank食物目录搜索筛选与详情查看.md",
+        "issue/issue-00009_在Bank管理自定义食物.md",
+        "issue/issue-00008_在Bank管理常用收藏餐.md",
+        "issue/issue-00020_实现Intake共用Liquid-Glass卡片与标签组件.md",
+        "issue/issue-00031_实现底栏加号Record入口按钮.md",
+        "issue/issue-00021_实现Intake共用底部上拉面板.md",
+        "issue/issue-00034_实现统一空状态与错误提示组件.md",
+        "issue/issue-00003_从Record或Bank手动选择食物份量并写入当日餐次.md",
+        "issue/issue-00055_解析语音为食物与餐次并经用户确认后记录.md",
+        "issue/issue-00032_实现拍照留档AI识别份量估算与确认入账流程.md",
+        "issue/issue-00037_实现饮食记录免费付费边界与订阅恢复管理.md",
+        "issue/issue-00060_说明健康照片语音与AI数据用途并遵守授权边界.md",
+        "issue/issue-00047_支持饮食数据导出删除与本地状态清除.md",
+        "issue/issue-00005_保持Intake原生玻璃视觉信息密度与辅助功能适配.md",
+        "issue/issue-00004_使用中性长期饮食文案并避免焦虑式提示.md",
+        "issue/issue-00059_记录饮食记录预算食物库与个人设置的功能验收标准.md"
       ],
       "legacy_ids": [
         "0.0.1-PM-A-000",
@@ -2829,7 +2829,7 @@
     {
       "id": "0.0.1-PM-A-000",
       "type": "PM",
-      "file": "issue_定义Intake产品定位用户问题与产品家族关系.md",
+      "file": "issue-00017_定义Intake产品定位用户问题与产品家族关系.md",
       "title": "定义Intake产品定位用户问题与产品家族关系",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -2863,7 +2863,7 @@
     {
       "id": "0.0.1-PM-B-000",
       "type": "PM",
-      "file": "issue_明确Intake首版健康授权与饮食记录交付范围.md",
+      "file": "issue-00049_明确Intake首版健康授权与饮食记录交付范围.md",
       "title": "明确Intake首版健康授权与饮食记录交付范围",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -2890,7 +2890,7 @@
     {
       "id": "migration-6fac46e9b22a",
       "type": "QA",
-      "file": "issue_记录TS交互与设计原型的阶段边界.md",
+      "file": "issue-00056_记录TS交互与设计原型的阶段边界.md",
       "title": "记录TS交互与设计原型的阶段边界",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [],
@@ -2900,7 +2900,7 @@
     {
       "id": "0.1.0-UI-A-000",
       "type": "UI",
-      "file": "issue_建立Intake独立TS原型画布页面导航与评审入口.md",
+      "file": "issue-00040_建立Intake独立TS原型画布页面导航与评审入口.md",
       "title": "建立Intake独立TS原型画布页面导航与评审入口",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -2963,7 +2963,7 @@
     {
       "id": "0.1.0-UI-A-000",
       "type": "UI",
-      "file": "issue_重整TS原型Log热量预算日期与餐次卡片.md",
+      "file": "issue-00065_重整TS原型Log热量预算日期与餐次卡片.md",
       "title": "重整TS原型Log热量预算日期与餐次卡片",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -3026,7 +3026,7 @@
     {
       "id": "0.1.0-UI-A-000",
       "type": "UI",
-      "file": "issue_实现TS原型Add相机识别编辑与可拖拽结果拉篮.md",
+      "file": "issue-00030_实现TS原型Add相机识别编辑与可拖拽结果拉篮.md",
       "title": "实现TS原型Add相机识别编辑与可拖拽结果拉篮",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -3089,7 +3089,7 @@
     {
       "id": "0.1.0-UI-A-000",
       "type": "UI",
-      "file": "issue_补齐TS原型Bank目录缩略图与底部搜索筛选.md",
+      "file": "issue-00053_补齐TS原型Bank目录缩略图与底部搜索筛选.md",
       "title": "补齐TS原型Bank目录缩略图与底部搜索筛选",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -3152,7 +3152,7 @@
     {
       "id": "0.1.0-UI-A-000",
       "type": "UI",
-      "file": "issue_整理TS原型Me个人状态目标编辑与健康同步状态.md",
+      "file": "issue-00048_整理TS原型Me个人状态目标编辑与健康同步状态.md",
       "title": "整理TS原型Me个人状态目标编辑与健康同步状态",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -3215,7 +3215,7 @@
     {
       "id": "0.1.0-FE-A-000",
       "type": "FE",
-      "file": "issue_建立TS饮食记录应用的PWA与真实手机体验基线.md",
+      "file": "issue-00041_建立TS饮食记录应用的PWA与真实手机体验基线.md",
       "title": "建立TS饮食记录应用的PWA与真实手机体验基线",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -3239,7 +3239,7 @@
     {
       "id": "0.1.0-UX-A-000",
       "type": "UX",
-      "file": "issue_完成TS饮食记录应用邮箱注册登录与退出体验.md",
+      "file": "issue-00016_完成TS饮食记录应用邮箱注册登录与退出体验.md",
       "title": "完成TS饮食记录应用邮箱注册登录与退出体验",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -3434,7 +3434,7 @@
     {
       "id": "0.1.0-UX-A-000",
       "type": "UX",
-      "file": "issue_完成TS应用主屏幕安装与手机适配体验.md",
+      "file": "issue-00015_完成TS应用主屏幕安装与手机适配体验.md",
       "title": "完成TS应用主屏幕安装与手机适配体验",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -3629,7 +3629,7 @@
     {
       "id": "0.1.0-UX-A-000",
       "type": "UX",
-      "file": "issue_联动Log日期热量预算宏量营养与餐次管理.md",
+      "file": "issue-00052_联动Log日期热量预算宏量营养与餐次管理.md",
       "title": "联动Log日期热量预算宏量营养与餐次管理",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -3824,7 +3824,7 @@
     {
       "id": "0.1.0-UX-A-000",
       "type": "UX",
-      "file": "issue_完成Add食物识别编辑手动添加与返回流程.md",
+      "file": "issue-00012_完成Add食物识别编辑手动添加与返回流程.md",
       "title": "完成Add食物识别编辑手动添加与返回流程",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -4019,7 +4019,7 @@
     {
       "id": "0.1.0-UX-A-000",
       "type": "UX",
-      "file": "issue_完成Bank搜索筛选添加食物与收藏管理.md",
+      "file": "issue-00013_完成Bank搜索筛选添加食物与收藏管理.md",
       "title": "完成Bank搜索筛选添加食物与收藏管理",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -4214,7 +4214,7 @@
     {
       "id": "0.1.0-UX-A-000",
       "type": "UX",
-      "file": "issue_完成Me目标计划与基础资料编辑体验.md",
+      "file": "issue-00014_完成Me目标计划与基础资料编辑体验.md",
       "title": "完成Me目标计划与基础资料编辑体验",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -4409,7 +4409,7 @@
     {
       "id": "0.1.0-UX-A-000",
       "type": "UX",
-      "file": "issue_保留TS饮食记录本地数据并隔离登录用户.md",
+      "file": "issue-00006_保留TS饮食记录本地数据并隔离登录用户.md",
       "title": "保留TS饮食记录本地数据并隔离登录用户",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -4604,7 +4604,7 @@
     {
       "id": "0.1.0-UX-A-000",
       "type": "UX",
-      "file": "issue_展示TS应用数据存储说明与演示能力边界.md",
+      "file": "issue-00039_展示TS应用数据存储说明与演示能力边界.md",
       "title": "展示TS应用数据存储说明与演示能力边界",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -4799,7 +4799,7 @@
     {
       "id": "0.1.0-UX-A-000",
       "type": "UX",
-      "file": "issue_补齐TS饮食记录原型登录输入识别的异常与空状态.md",
+      "file": "issue-00054_补齐TS饮食记录原型登录输入识别的异常与空状态.md",
       "title": "补齐TS饮食记录原型登录输入识别的异常与空状态",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -4994,7 +4994,7 @@
     {
       "id": "0.1.0-QA-A-000",
       "type": "QA",
-      "file": "issue_验证TS应用Log添加食物库与目标设置的饮食记录闭环.md",
+      "file": "issue-00068_验证TS应用Log添加食物库与目标设置的饮食记录闭环.md",
       "title": "验证TS应用Log添加食物库与目标设置的饮食记录闭环",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5039,7 +5039,7 @@
     {
       "id": "migration-45f33b49e149",
       "type": "API",
-      "file": "issue_记录可用TS应用数据账户与注册的阶段边界.md",
+      "file": "issue-00058_记录可用TS应用数据账户与注册的阶段边界.md",
       "title": "记录可用TS应用数据账户与注册的阶段边界",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [],
@@ -5049,7 +5049,7 @@
     {
       "id": "0.2.0-API-A-000",
       "type": "API",
-      "file": "issue_建立轻量邮箱注册登录会话与服务端边界.md",
+      "file": "issue-00044_建立轻量邮箱注册登录会话与服务端边界.md",
       "title": "建立轻量邮箱注册登录会话与服务端边界",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5083,7 +5083,7 @@
     {
       "id": "0.2.0-API-A-000",
       "type": "API",
-      "file": "issue_迁移邮箱认证部署并保留被替代的NAS要求.md",
+      "file": "issue-00061_迁移邮箱认证部署并保留被替代的NAS要求.md",
       "title": "迁移邮箱认证部署并保留被替代的NAS要求",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5117,7 +5117,7 @@
     {
       "id": "0.2.0-DB-A-000",
       "type": "DB",
-      "file": "issue_建立TS饮食记录模型本地状态与持久化.md",
+      "file": "issue-00042_建立TS饮食记录模型本地状态与持久化.md",
       "title": "建立TS饮食记录模型本地状态与持久化",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5153,7 +5153,7 @@
     {
       "id": "0.2.0-DB-A-000",
       "type": "DB",
-      "file": "issue_验证TS食物记录变化后的营养预算计算.md",
+      "file": "issue-00069_验证TS食物记录变化后的营养预算计算.md",
       "title": "验证TS食物记录变化后的营养预算计算",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5189,7 +5189,7 @@
     {
       "id": "0.2.0-QA-A-000",
       "type": "QA",
-      "file": "issue_验收TS应用构建主屏幕使用与核心功能并准备迁移.md",
+      "file": "issue-00067_验收TS应用构建主屏幕使用与核心功能并准备迁移.md",
       "title": "验收TS应用构建主屏幕使用与核心功能并准备迁移",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5220,7 +5220,7 @@
     {
       "id": "0.2.0-API-B-000",
       "type": "API",
-      "file": "issue_保留已并入轻量账户任务的真实邮箱认证与部署记录.md",
+      "file": "issue-00007_保留已并入轻量账户任务的真实邮箱认证与部署记录.md",
       "title": "保留已并入轻量账户任务的真实邮箱认证与部署记录",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5255,7 +5255,7 @@
     {
       "id": "0.2.0-DB-B-000",
       "type": "DB",
-      "file": "issue_实现按用户隔离的LocalStorage饮食记录持久化.md",
+      "file": "issue-00033_实现按用户隔离的LocalStorage饮食记录持久化.md",
       "title": "实现按用户隔离的LocalStorage饮食记录持久化",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5302,7 +5302,7 @@
     {
       "id": "0.2.0-DATA-A-000",
       "type": "DATA",
-      "file": "issue_建立代码库维护的食物数据库CSV资产.md",
+      "file": "issue-00043_建立代码库维护的食物数据库CSV资产.md",
       "title": "建立代码库维护的食物数据库CSV资产",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5348,7 +5348,7 @@
     {
       "id": "0.2.0-SEC-A-000",
       "type": "SEC",
-      "file": "issue_明确TS饮食记录本地优先隐私与上传边界.md",
+      "file": "issue-00050_明确TS饮食记录本地优先隐私与上传边界.md",
       "title": "明确TS饮食记录本地优先隐私与上传边界",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5376,7 +5376,7 @@
     {
       "id": "0.2.0-CI-A-000",
       "type": "CI",
-      "file": "issue_配置推送后自动部署Intake至Vercel.md",
+      "file": "issue-00064_配置推送后自动部署Intake至Vercel.md",
       "title": "配置推送后自动部署Intake至Vercel",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5391,7 +5391,7 @@
     {
       "id": "0.2.0-ARCH-A-000",
       "type": "ARCH",
-      "file": "issue_隔离Intake代码维护与业务数据存储.md",
+      "file": "issue-00066_隔离Intake代码维护与业务数据存储.md",
       "title": "隔离Intake代码维护与业务数据存储",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5406,7 +5406,7 @@
     {
       "id": "migration-a914b66f19d2",
       "type": "SEC",
-      "file": "issue_记录原生iOS饮食预算应用的阶段边界.md",
+      "file": "issue-00057_记录原生iOS饮食预算应用的阶段边界.md",
       "title": "记录原生iOS饮食预算应用的阶段边界",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [],
@@ -5416,7 +5416,7 @@
     {
       "id": "0.3.0-API-A-000",
       "type": "API",
-      "file": "issue_接入Apple健康授权身体能量与运动数据.md",
+      "file": "issue-00045_接入Apple健康授权身体能量与运动数据.md",
       "title": "接入Apple健康授权身体能量与运动数据",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5450,7 +5450,7 @@
     {
       "id": "0.3.0-BE-A-000",
       "type": "BE",
-      "file": "issue_实现饮食目标设置与每日实时热量预算计算.md",
+      "file": "issue-00036_实现饮食目标设置与每日实时热量预算计算.md",
       "title": "实现饮食目标设置与每日实时热量预算计算",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5488,7 +5488,7 @@
     {
       "id": "0.3.0-DATA-A-000",
       "type": "DATA",
-      "file": "issue_定义食物品牌餐次与饮食明细的营养数据模型.md",
+      "file": "issue-00018_定义食物品牌餐次与饮食明细的营养数据模型.md",
       "title": "定义食物品牌餐次与饮食明细的营养数据模型",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5534,7 +5534,7 @@
     {
       "id": "0.3.0-DATA-B-000",
       "type": "DATA",
-      "file": "issue_实现食物常用餐品牌与中英文别名搜索筛选.md",
+      "file": "issue-00035_实现食物常用餐品牌与中英文别名搜索筛选.md",
       "title": "实现食物常用餐品牌与中英文别名搜索筛选",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5554,7 +5554,7 @@
     {
       "id": "0.3.0-UI-A-000",
       "type": "UI",
-      "file": "issue_实现Intake原生底栏与核心页面导航.md",
+      "file": "issue-00022_实现Intake原生底栏与核心页面导航.md",
       "title": "实现Intake原生底栏与核心页面导航",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5583,7 +5583,7 @@
     {
       "id": "0.3.0-UI-B-000",
       "type": "UI",
-      "file": "issue_实现Me个人状态目标摘要与计划编辑.md",
+      "file": "issue-00025_实现Me个人状态目标摘要与计划编辑.md",
       "title": "实现Me个人状态目标摘要与计划编辑",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5661,7 +5661,7 @@
     {
       "id": "0.3.0-UI-B-000",
       "type": "UI",
-      "file": "issue_显示Me健康数据授权与逐项同步状态.md",
+      "file": "issue-00051_显示Me健康数据授权与逐项同步状态.md",
       "title": "显示Me健康数据授权与逐项同步状态",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5739,7 +5739,7 @@
     {
       "id": "0.3.0-UI-B-000",
       "type": "UI",
-      "file": "issue_连接Me历史回顾与收藏入口.md",
+      "file": "issue-00063_连接Me历史回顾与收藏入口.md",
       "title": "连接Me历史回顾与收藏入口",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5817,7 +5817,7 @@
     {
       "id": "0.3.0-UI-B-000",
       "type": "UI",
-      "file": "issue_实现Me设置入口与偏好菜单.md",
+      "file": "issue-00027_实现Me设置入口与偏好菜单.md",
       "title": "实现Me设置入口与偏好菜单",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5895,7 +5895,7 @@
     {
       "id": "0.3.0-UI-B-000",
       "type": "UI",
-      "file": "issue_实现Me订阅设置与付费状态入口.md",
+      "file": "issue-00026_实现Me订阅设置与付费状态入口.md",
       "title": "实现Me订阅设置与付费状态入口",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -5973,7 +5973,7 @@
     {
       "id": "0.3.0-UI-B-000",
       "type": "UI",
-      "file": "issue_实现Me隐私与数据管理设置菜单.md",
+      "file": "issue-00028_实现Me隐私与数据管理设置菜单.md",
       "title": "实现Me隐私与数据管理设置菜单",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6051,7 +6051,7 @@
     {
       "id": "0.3.0-UI-C-000",
       "type": "UI",
-      "file": "issue_实现Log日期切换热量预算与营养进度概览.md",
+      "file": "issue-00023_实现Log日期切换热量预算与营养进度概览.md",
       "title": "实现Log日期切换热量预算与营养进度概览",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6159,7 +6159,7 @@
     {
       "id": "0.3.0-UI-C-000",
       "type": "UI",
-      "file": "issue_在Log提供语音输入记录入口.md",
+      "file": "issue-00010_在Log提供语音输入记录入口.md",
       "title": "在Log提供语音输入记录入口",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6267,7 +6267,7 @@
     {
       "id": "0.3.0-UI-C-000",
       "type": "UI",
-      "file": "issue_展示Log健康数据同步状态与操作入口.md",
+      "file": "issue-00038_展示Log健康数据同步状态与操作入口.md",
       "title": "展示Log健康数据同步状态与操作入口",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6375,7 +6375,7 @@
     {
       "id": "0.3.0-UI-C-000",
       "type": "UI",
-      "file": "issue_实现Log餐次列表的收起展开与食物明细操作.md",
+      "file": "issue-00024_实现Log餐次列表的收起展开与食物明细操作.md",
       "title": "实现Log餐次列表的收起展开与食物明细操作",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6483,7 +6483,7 @@
     {
       "id": "0.3.0-UI-C-000",
       "type": "UI",
-      "file": "issue_提供Log营养趋势与历史回顾入口.md",
+      "file": "issue-00046_提供Log营养趋势与历史回顾入口.md",
       "title": "提供Log营养趋势与历史回顾入口",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6591,7 +6591,7 @@
     {
       "id": "0.3.0-UI-D-000",
       "type": "UI",
-      "file": "issue_实现Record相机语音与可拖拽输入区域.md",
+      "file": "issue-00029_实现Record相机语音与可拖拽输入区域.md",
       "title": "实现Record相机语音与可拖拽输入区域",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6670,7 +6670,7 @@
     {
       "id": "0.3.0-UI-D-000",
       "type": "UI",
-      "file": "issue_在Record选择近期收藏食物并确认餐次记录.md",
+      "file": "issue-00011_在Record选择近期收藏食物并确认餐次记录.md",
       "title": "在Record选择近期收藏食物并确认餐次记录",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6749,7 +6749,7 @@
     {
       "id": "0.3.0-UI-E-000",
       "type": "UI",
-      "file": "issue_实现Bank食物目录搜索筛选与详情查看.md",
+      "file": "issue-00019_实现Bank食物目录搜索筛选与详情查看.md",
       "title": "实现Bank食物目录搜索筛选与详情查看",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6829,7 +6829,7 @@
     {
       "id": "0.3.0-UI-E-000",
       "type": "UI",
-      "file": "issue_在Bank管理自定义食物.md",
+      "file": "issue-00009_在Bank管理自定义食物.md",
       "title": "在Bank管理自定义食物",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6909,7 +6909,7 @@
     {
       "id": "0.3.0-UI-E-000",
       "type": "UI",
-      "file": "issue_在Bank管理常用收藏餐.md",
+      "file": "issue-00008_在Bank管理常用收藏餐.md",
       "title": "在Bank管理常用收藏餐",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -6989,7 +6989,7 @@
     {
       "id": "0.3.0-UI-F-000",
       "type": "UI",
-      "file": "issue_实现Intake共用Liquid-Glass卡片与标签组件.md",
+      "file": "issue-00020_实现Intake共用Liquid-Glass卡片与标签组件.md",
       "title": "实现Intake共用Liquid-Glass卡片与标签组件",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7038,7 +7038,7 @@
     {
       "id": "0.3.0-UI-F-000",
       "type": "UI",
-      "file": "issue_实现底栏加号Record入口按钮.md",
+      "file": "issue-00031_实现底栏加号Record入口按钮.md",
       "title": "实现底栏加号Record入口按钮",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7087,7 +7087,7 @@
     {
       "id": "0.3.0-UI-F-000",
       "type": "UI",
-      "file": "issue_实现Intake共用底部上拉面板.md",
+      "file": "issue-00021_实现Intake共用底部上拉面板.md",
       "title": "实现Intake共用底部上拉面板",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7136,7 +7136,7 @@
     {
       "id": "0.3.0-UI-F-000",
       "type": "UI",
-      "file": "issue_实现统一空状态与错误提示组件.md",
+      "file": "issue-00034_实现统一空状态与错误提示组件.md",
       "title": "实现统一空状态与错误提示组件",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7185,7 +7185,7 @@
     {
       "id": "0.3.0-FE-A-000",
       "type": "FE",
-      "file": "issue_从Record或Bank手动选择食物份量并写入当日餐次.md",
+      "file": "issue-00003_从Record或Bank手动选择食物份量并写入当日餐次.md",
       "title": "从Record或Bank手动选择食物份量并写入当日餐次",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7203,7 +7203,7 @@
     {
       "id": "0.3.0-API-B-000",
       "type": "API",
-      "file": "issue_解析语音为食物与餐次并经用户确认后记录.md",
+      "file": "issue-00055_解析语音为食物与餐次并经用户确认后记录.md",
       "title": "解析语音为食物与餐次并经用户确认后记录",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7225,7 +7225,7 @@
     {
       "id": "0.3.0-API-C-000",
       "type": "API",
-      "file": "issue_实现拍照留档AI识别份量估算与确认入账流程.md",
+      "file": "issue-00032_实现拍照留档AI识别份量估算与确认入账流程.md",
       "title": "实现拍照留档AI识别份量估算与确认入账流程",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7248,7 +7248,7 @@
     {
       "id": "0.3.0-BE-B-000",
       "type": "BE",
-      "file": "issue_实现饮食记录免费付费边界与订阅恢复管理.md",
+      "file": "issue-00037_实现饮食记录免费付费边界与订阅恢复管理.md",
       "title": "实现饮食记录免费付费边界与订阅恢复管理",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7269,7 +7269,7 @@
     {
       "id": "0.3.0-SEC-A-000",
       "type": "SEC",
-      "file": "issue_说明健康照片语音与AI数据用途并遵守授权边界.md",
+      "file": "issue-00060_说明健康照片语音与AI数据用途并遵守授权边界.md",
       "title": "说明健康照片语音与AI数据用途并遵守授权边界",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7289,7 +7289,7 @@
     {
       "id": "0.3.0-SEC-A-000",
       "type": "SEC",
-      "file": "issue_支持饮食数据导出删除与本地状态清除.md",
+      "file": "issue-00047_支持饮食数据导出删除与本地状态清除.md",
       "title": "支持饮食数据导出删除与本地状态清除",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7309,7 +7309,7 @@
     {
       "id": "0.3.0-UI-G-000",
       "type": "UI",
-      "file": "issue_保持Intake原生玻璃视觉信息密度与辅助功能适配.md",
+      "file": "issue-00005_保持Intake原生玻璃视觉信息密度与辅助功能适配.md",
       "title": "保持Intake原生玻璃视觉信息密度与辅助功能适配",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7333,7 +7333,7 @@
     {
       "id": "0.3.0-CONTENT-A-000",
       "type": "CONTENT",
-      "file": "issue_使用中性长期饮食文案并避免焦虑式提示.md",
+      "file": "issue-00004_使用中性长期饮食文案并避免焦虑式提示.md",
       "title": "使用中性长期饮食文案并避免焦虑式提示",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7352,7 +7352,7 @@
     {
       "id": "0.3.0-QA-A-000",
       "type": "QA",
-      "file": "issue_记录饮食记录预算食物库与个人设置的功能验收标准.md",
+      "file": "issue-00059_记录饮食记录预算食物库与个人设置的功能验收标准.md",
       "title": "记录饮食记录预算食物库与个人设置的功能验收标准",
       "source": "REQUIREMENTS.md",
       "legacy_ids": [
@@ -7383,7 +7383,7 @@
     {
       "time": "2026-10-24 06:30:10 UTC",
       "old_to_current_files": {
-        "issue/issue-DOC-migration-20261023-DOC-migrate-project-workflow-versioncontrolid.md": "issue/issue_迁移项目任务与协作记录.md"
+        "issue/issue-DOC-migration-20261023-DOC-migrate-project-workflow-versioncontrolid.md": "issue/issue-00062_迁移项目任务与协作记录.md"
       },
       "new_format": "issue-specific-task-description[-verified-implementation-version].md",
       "batch": "native-document-records"
@@ -7392,142 +7392,142 @@
       "time": "2026-10-24 07:11:21 UTC",
       "old_to_current_files": {
         "issue/issue-0.0.1-PM-A-000-PM-product-versioncontrolid.md": [
-          "issue/issue_定义Intake产品定位用户问题与产品家族关系.md"
+          "issue/issue-00017_定义Intake产品定位用户问题与产品家族关系.md"
         ],
         "issue/issue-0.0.1-PM-B-000-PM-mvp-scope-versioncontrolid.md": [
-          "issue/issue_明确Intake首版健康授权与饮食记录交付范围.md"
+          "issue/issue-00049_明确Intake首版健康授权与饮食记录交付范围.md"
         ],
         "issue/issue-migration-6fac46e9b22a-QA-ts-verification-interaction-versioncontrolid.md": [
-          "issue/issue_记录TS交互与设计原型的阶段边界.md"
+          "issue/issue-00056_记录TS交互与设计原型的阶段边界.md"
         ],
         "issue/issue-0.1.0-UI-A-000-UI-ts-interaction-versioncontrolid.md": [
-          "issue/issue_建立Intake独立TS原型画布页面导航与评审入口.md",
-          "issue/issue_重整TS原型Log热量预算日期与餐次卡片.md",
-          "issue/issue_实现TS原型Add相机识别编辑与可拖拽结果拉篮.md",
-          "issue/issue_补齐TS原型Bank目录缩略图与底部搜索筛选.md",
-          "issue/issue_整理TS原型Me个人状态目标编辑与健康同步状态.md"
+          "issue/issue-00040_建立Intake独立TS原型画布页面导航与评审入口.md",
+          "issue/issue-00065_重整TS原型Log热量预算日期与餐次卡片.md",
+          "issue/issue-00030_实现TS原型Add相机识别编辑与可拖拽结果拉篮.md",
+          "issue/issue-00053_补齐TS原型Bank目录缩略图与底部搜索筛选.md",
+          "issue/issue-00048_整理TS原型Me个人状态目标编辑与健康同步状态.md"
         ],
         "issue/issue-0.1.0-FE-A-000-FE-ts-verification-scope-versioncontrolid.md": [
-          "issue/issue_建立TS饮食记录应用的PWA与真实手机体验基线.md"
+          "issue/issue-00041_建立TS饮食记录应用的PWA与真实手机体验基线.md"
         ],
         "issue/issue-0.1.0-UX-A-000-UX-ts-experience-versioncontrolid.md": [
-          "issue/issue_完成TS饮食记录应用邮箱注册登录与退出体验.md",
-          "issue/issue_完成TS应用主屏幕安装与手机适配体验.md",
-          "issue/issue_联动Log日期热量预算宏量营养与餐次管理.md",
-          "issue/issue_完成Add食物识别编辑手动添加与返回流程.md",
-          "issue/issue_完成Bank搜索筛选添加食物与收藏管理.md",
-          "issue/issue_完成Me目标计划与基础资料编辑体验.md",
-          "issue/issue_保留TS饮食记录本地数据并隔离登录用户.md",
-          "issue/issue_展示TS应用数据存储说明与演示能力边界.md",
-          "issue/issue_补齐TS饮食记录原型登录输入识别的异常与空状态.md"
+          "issue/issue-00016_完成TS饮食记录应用邮箱注册登录与退出体验.md",
+          "issue/issue-00015_完成TS应用主屏幕安装与手机适配体验.md",
+          "issue/issue-00052_联动Log日期热量预算宏量营养与餐次管理.md",
+          "issue/issue-00012_完成Add食物识别编辑手动添加与返回流程.md",
+          "issue/issue-00013_完成Bank搜索筛选添加食物与收藏管理.md",
+          "issue/issue-00014_完成Me目标计划与基础资料编辑体验.md",
+          "issue/issue-00006_保留TS饮食记录本地数据并隔离登录用户.md",
+          "issue/issue-00039_展示TS应用数据存储说明与演示能力边界.md",
+          "issue/issue-00054_补齐TS饮食记录原型登录输入识别的异常与空状态.md"
         ],
         "issue/issue-0.1.0-QA-A-000-QA-interaction-verification-versioncontrolid.md": [
-          "issue/issue_验证TS应用Log添加食物库与目标设置的饮食记录闭环.md"
+          "issue/issue-00068_验证TS应用Log添加食物库与目标设置的饮食记录闭环.md"
         ],
         "issue/issue-migration-45f33b49e149-API-ts-web-data-account-registration-versioncontrolid.md": [
-          "issue/issue_记录可用TS应用数据账户与注册的阶段边界.md"
+          "issue/issue-00058_记录可用TS应用数据账户与注册的阶段边界.md"
         ],
         "issue/issue-0.2.0-API-A-000-API-account-registration-login-service-versioncontrolid.md": [
-          "issue/issue_建立轻量邮箱注册登录会话与服务端边界.md",
-          "issue/issue_迁移邮箱认证部署并保留被替代的NAS要求.md"
+          "issue/issue-00044_建立轻量邮箱注册登录会话与服务端边界.md",
+          "issue/issue-00061_迁移邮箱认证部署并保留被替代的NAS要求.md"
         ],
         "issue/issue-0.2.0-DB-A-000-DB-web-local-state-versioncontrolid.md": [
-          "issue/issue_建立TS饮食记录模型本地状态与持久化.md",
-          "issue/issue_验证TS食物记录变化后的营养预算计算.md"
+          "issue/issue-00042_建立TS饮食记录模型本地状态与持久化.md",
+          "issue/issue-00069_验证TS食物记录变化后的营养预算计算.md"
         ],
         "issue/issue-0.2.0-QA-A-000-QA-ts-web-app-acceptance-versioncontrolid.md": [
-          "issue/issue_验收TS应用构建主屏幕使用与核心功能并准备迁移.md"
+          "issue/issue-00067_验收TS应用构建主屏幕使用与核心功能并准备迁移.md"
         ],
         "issue/issue-0.2.0-API-B-000-API-account-authentication-deployment-versioncontrolid.md": [
-          "issue/issue_保留已并入轻量账户任务的真实邮箱认证与部署记录.md"
+          "issue/issue-00007_保留已并入轻量账户任务的真实邮箱认证与部署记录.md"
         ],
         "issue/issue-0.2.0-DB-B-000-DB-local-data-versioncontrolid.md": [
-          "issue/issue_实现按用户隔离的LocalStorage饮食记录持久化.md"
+          "issue/issue-00033_实现按用户隔离的LocalStorage饮食记录持久化.md"
         ],
         "issue/issue-0.2.0-DATA-A-000-DATA-data-database-csv-assets-versioncontrolid.md": [
-          "issue/issue_建立代码库维护的食物数据库CSV资产.md"
+          "issue/issue-00043_建立代码库维护的食物数据库CSV资产.md"
         ],
         "issue/issue-0.2.0-SEC-A-000-SEC-privacy-acceptance-versioncontrolid.md": [
-          "issue/issue_明确TS饮食记录本地优先隐私与上传边界.md"
+          "issue/issue-00050_明确TS饮食记录本地优先隐私与上传边界.md"
         ],
         "issue/issue-0.2.0-CI-A-000-CI-vercel-deployment-versioncontrolid.md": [
-          "issue/issue_配置推送后自动部署Intake至Vercel.md"
+          "issue/issue-00064_配置推送后自动部署Intake至Vercel.md"
         ],
         "issue/issue-0.2.0-ARCH-A-000-ARCH-data-versioncontrolid.md": [
-          "issue/issue_隔离Intake代码维护与业务数据存储.md"
+          "issue/issue-00066_隔离Intake代码维护与业务数据存储.md"
         ],
         "issue/issue-migration-a914b66f19d2-SEC-ios-swift-app-versioncontrolid.md": [
-          "issue/issue_记录原生iOS饮食预算应用的阶段边界.md"
+          "issue/issue-00057_记录原生iOS饮食预算应用的阶段边界.md"
         ],
         "issue/issue-0.3.0-API-A-000-API-apple-sync-versioncontrolid.md": [
-          "issue/issue_接入Apple健康授权身体能量与运动数据.md"
+          "issue/issue-00045_接入Apple健康授权身体能量与运动数据.md"
         ],
         "issue/issue-0.3.0-BE-A-000-BE-goal-versioncontrolid.md": [
-          "issue/issue_实现饮食目标设置与每日实时热量预算计算.md"
+          "issue/issue-00036_实现饮食目标设置与每日实时热量预算计算.md"
         ],
         "issue/issue-0.3.0-DATA-A-000-DATA-data-versioncontrolid.md": [
-          "issue/issue_定义食物品牌餐次与饮食明细的营养数据模型.md"
+          "issue/issue-00018_定义食物品牌餐次与饮食明细的营养数据模型.md"
         ],
         "issue/issue-0.3.0-DATA-B-000-DATA-search-filter-versioncontrolid.md": [
-          "issue/issue_实现食物常用餐品牌与中英文别名搜索筛选.md"
+          "issue/issue-00035_实现食物常用餐品牌与中英文别名搜索筛选.md"
         ],
         "issue/issue-0.3.0-UI-A-000-UI-app-interface-versioncontrolid.md": [
-          "issue/issue_实现Intake原生底栏与核心页面导航.md"
+          "issue/issue-00022_实现Intake原生底栏与核心页面导航.md"
         ],
         "issue/issue-0.3.0-UI-B-000-UI-me-versioncontrolid.md": [
-          "issue/issue_实现Me个人状态目标摘要与计划编辑.md",
-          "issue/issue_显示Me健康数据授权与逐项同步状态.md",
-          "issue/issue_连接Me历史回顾与收藏入口.md",
-          "issue/issue_实现Me设置入口与偏好菜单.md",
-          "issue/issue_实现Me订阅设置与付费状态入口.md",
-          "issue/issue_实现Me隐私与数据管理设置菜单.md"
+          "issue/issue-00025_实现Me个人状态目标摘要与计划编辑.md",
+          "issue/issue-00051_显示Me健康数据授权与逐项同步状态.md",
+          "issue/issue-00063_连接Me历史回顾与收藏入口.md",
+          "issue/issue-00027_实现Me设置入口与偏好菜单.md",
+          "issue/issue-00026_实现Me订阅设置与付费状态入口.md",
+          "issue/issue-00028_实现Me隐私与数据管理设置菜单.md"
         ],
         "issue/issue-0.3.0-UI-C-000-UI-log-versioncontrolid.md": [
-          "issue/issue_实现Log日期切换热量预算与营养进度概览.md",
-          "issue/issue_在Log提供语音输入记录入口.md",
-          "issue/issue_展示Log健康数据同步状态与操作入口.md",
-          "issue/issue_实现Log餐次列表的收起展开与食物明细操作.md",
-          "issue/issue_提供Log营养趋势与历史回顾入口.md"
+          "issue/issue-00023_实现Log日期切换热量预算与营养进度概览.md",
+          "issue/issue-00010_在Log提供语音输入记录入口.md",
+          "issue/issue-00038_展示Log健康数据同步状态与操作入口.md",
+          "issue/issue-00024_实现Log餐次列表的收起展开与食物明细操作.md",
+          "issue/issue-00046_提供Log营养趋势与历史回顾入口.md"
         ],
         "issue/issue-0.3.0-UI-D-000-UI-record-versioncontrolid.md": [
-          "issue/issue_实现Record相机语音与可拖拽输入区域.md",
-          "issue/issue_在Record选择近期收藏食物并确认餐次记录.md"
+          "issue/issue-00029_实现Record相机语音与可拖拽输入区域.md",
+          "issue/issue-00011_在Record选择近期收藏食物并确认餐次记录.md"
         ],
         "issue/issue-0.3.0-UI-E-000-UI-bank-versioncontrolid.md": [
-          "issue/issue_实现Bank食物目录搜索筛选与详情查看.md",
-          "issue/issue_在Bank管理自定义食物.md",
-          "issue/issue_在Bank管理常用收藏餐.md"
+          "issue/issue-00019_实现Bank食物目录搜索筛选与详情查看.md",
+          "issue/issue-00009_在Bank管理自定义食物.md",
+          "issue/issue-00008_在Bank管理常用收藏餐.md"
         ],
         "issue/issue-0.3.0-UI-F-000-UI-visual-versioncontrolid.md": [
-          "issue/issue_实现Intake共用Liquid-Glass卡片与标签组件.md",
-          "issue/issue_实现底栏加号Record入口按钮.md",
-          "issue/issue_实现Intake共用底部上拉面板.md",
-          "issue/issue_实现统一空状态与错误提示组件.md"
+          "issue/issue-00020_实现Intake共用Liquid-Glass卡片与标签组件.md",
+          "issue/issue-00031_实现底栏加号Record入口按钮.md",
+          "issue/issue-00021_实现Intake共用底部上拉面板.md",
+          "issue/issue-00034_实现统一空状态与错误提示组件.md"
         ],
         "issue/issue-0.3.0-FE-A-000-FE-project-goal-versioncontrolid.md": [
-          "issue/issue_从Record或Bank手动选择食物份量并写入当日餐次.md"
+          "issue/issue-00003_从Record或Bank手动选择食物份量并写入当日餐次.md"
         ],
         "issue/issue-0.3.0-API-B-000-API-project-goal-versioncontrolid.md": [
-          "issue/issue_解析语音为食物与餐次并经用户确认后记录.md"
+          "issue/issue-00055_解析语音为食物与餐次并经用户确认后记录.md"
         ],
         "issue/issue-0.3.0-API-C-000-API-ai-versioncontrolid.md": [
-          "issue/issue_实现拍照留档AI识别份量估算与确认入账流程.md"
+          "issue/issue-00032_实现拍照留档AI识别份量估算与确认入账流程.md"
         ],
         "issue/issue-0.3.0-BE-B-000-BE-subscription-versioncontrolid.md": [
-          "issue/issue_实现饮食记录免费付费边界与订阅恢复管理.md"
+          "issue/issue-00037_实现饮食记录免费付费边界与订阅恢复管理.md"
         ],
         "issue/issue-0.3.0-SEC-A-000-SEC-privacy-data-admin-versioncontrolid.md": [
-          "issue/issue_说明健康照片语音与AI数据用途并遵守授权边界.md",
-          "issue/issue_支持饮食数据导出删除与本地状态清除.md"
+          "issue/issue-00060_说明健康照片语音与AI数据用途并遵守授权边界.md",
+          "issue/issue-00047_支持饮食数据导出删除与本地状态清除.md"
         ],
         "issue/issue-0.3.0-UI-G-000-UI-visual-versioncontrolid.md": [
-          "issue/issue_保持Intake原生玻璃视觉信息密度与辅助功能适配.md"
+          "issue/issue-00005_保持Intake原生玻璃视觉信息密度与辅助功能适配.md"
         ],
         "issue/issue-0.3.0-CONTENT-A-000-CONTENT-project-goal-versioncontrolid.md": [
-          "issue/issue_使用中性长期饮食文案并避免焦虑式提示.md"
+          "issue/issue-00004_使用中性长期饮食文案并避免焦虑式提示.md"
         ],
         "issue/issue-0.3.0-QA-A-000-QA-project-goal-versioncontrolid.md": [
-          "issue/issue_记录饮食记录预算食物库与个人设置的功能验收标准.md"
+          "issue/issue-00059_记录饮食记录预算食物库与个人设置的功能验收标准.md"
         ]
       },
       "new_format": "issue_任务描述[_实际实施版本].md",
