@@ -90,6 +90,8 @@ Intake 是一款 iOS 饮食摄入与实时热量预算 App。通过 Apple 健康
 
 ## 运行与验证
 
+用共享 Scheme `Intake` 在本地构建 iOS Debug 包时，[构建脚本](local-build.py) 按 Mac 当地日期生成 `yy.MMdd.序号`，例如 `26.1231.1`。同一台 Mac 上每个 App 每天从 1 开始，模拟器和真机共用序号。构建开始时取号，失败也会占号。直接重开已安装的 App 沿用原号，Release 继续使用原有配置。
+
 - 开发：Xcode 16.0+，iOS 26.0+ 模拟器/真机
 - 测试：Cmd+U（当前无测试文件，需后续补充）
 - 构建：Cmd+B
