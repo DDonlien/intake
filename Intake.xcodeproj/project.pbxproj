@@ -20,7 +20,7 @@
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		000000000000000000000029 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		000000000000000000000029 /* Version.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Version.xcconfig; sourceTree = "<group>"; };
 		000000000000000000000011 /* Intake.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Intake.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		000000000000000000000012 /* IntakeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IntakeApp.swift; sourceTree = "<group>"; };
 		000000000000000000000013 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
@@ -49,7 +49,7 @@
 		00000000000000000000000C = {
 			isa = PBXGroup;
 			children = (
-				000000000000000000000029 /* Debug.xcconfig */,
+				000000000000000000000029 /* Version.xcconfig */,
 				00000000000000000000000E /* Intake */,
 				00000000000000000000000D /* Products */,
 			);
@@ -284,7 +284,7 @@
 		};
 		00000000000000000000000A /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 000000000000000000000029 /* Debug.xcconfig */;
+			baseConfigurationReference = 000000000000000000000029 /* Version.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -315,11 +315,11 @@
 		};
 		00000000000000000000000B /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 000000000000000000000029 /* Version.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				CODE_SIGN_STYLE = Automatic;
-				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_ASSET_PATHS = "\"Intake/Preview Content\"";
 				ENABLE_PREVIEWS = YES;
 				GENERATE_INFOPLIST_FILE = YES;
